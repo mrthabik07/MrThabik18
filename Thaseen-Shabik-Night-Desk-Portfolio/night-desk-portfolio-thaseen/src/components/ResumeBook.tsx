@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { about, bookCovers, caseStudies, copy, experience, journey, metrics, moreRepos, profile, projects, site, skills } from "../data";
 import { githubHandle, linkedinHandle } from "../derived";
 
@@ -9,13 +9,34 @@ import { sig } from "../signature";
 type Face = { key: string; node: ReactNode; cover?: boolean };
 
 function Page({ n, title, children }: { n: number; title: string; children: ReactNode }) {
+  const root = useRef<HTMLDivElement>(null);
+  const body = useRef<HTMLDivElement>(null);
+  // Book pages have a fixed size: if the text is too long for this window, shrink it until it fits.
+  useLayoutEffect(() => {
+    const el = body.current;
+    const pg = root.current;
+    if (!el || !pg) return;
+    const fit = () => {
+      el.style.fontSize = "";
+      let scale = 1;
+      while (el.scrollHeight > el.clientHeight + 1 && scale > 0.5) {
+        scale -= 0.04;
+        el.style.fontSize = `${scale}em`;
+      }
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(pg);
+    document.fonts?.ready.then(fit).catch(() => {});
+    return () => ro.disconnect();
+  });
   return (
-    <div className="pg">
+    <div className="pg" ref={root}>
       <div className="pg__head">
         <span>{title}</span>
         <span>{String(n).padStart(2, "0")}</span>
       </div>
-      <div className="pg__body">{children}</div>
+      <div className="pg__body" ref={body}>{children}</div>
     </div>
   );
 }

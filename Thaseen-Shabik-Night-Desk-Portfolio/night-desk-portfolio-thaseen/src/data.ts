@@ -112,7 +112,7 @@ export const caseStudies: CaseStudy[] = [
     id: "shift",
     tag: "Shift leadership · HPDC",
     title: "Running a 26-person shift across two plants.",
-    summary: "Day-to-day shift operations in High-Pressure Die Casting for Plant 1 and Plant 2.",
+    summary: "Led day-to-day HPDC shift operations in Plant 1 and Plant 2.",
     problem: "Die casting lines depend on machines, robots and people working together, and every stoppage costs production.",
     approach: [
       "Led 2 OPED engineers and 24 production operators",
@@ -136,7 +136,7 @@ export const caseStudies: CaseStudy[] = [
     id: "cycle",
     tag: "VMC · Robotics",
     title: "Shorter cycles from programs and robots.",
-    summary: "Edited VMC programs and FANUC and ABB robot programs to improve cycle time.",
+    summary: "Edited VMC and FANUC / ABB robot programs to improve cycle time.",
     problem: "Cycle time and part handling decide how much a die casting cell can produce.",
     approach: [
       "Created and edited VMC programs (G-code, M-code) and tool offsets for better cycle time and machining speed",
@@ -160,7 +160,7 @@ export const caseStudies: CaseStudy[] = [
     id: "hybrid",
     tag: "Academic project · Energy",
     title: "Solar and wind charging one battery.",
-    summary: "A renewable energy demo model with live voltage and current monitoring.",
+    summary: "Solar and wind demo model with live voltage and current monitoring.",
     problem: "Show how two small renewable sources can share one battery and still power an AC load.",
     approach: [
       "Combined a 12V solar PV panel and a 12V DC motor wind turbine to charge a 12V battery",
@@ -224,7 +224,7 @@ export const projects = [
     stack: ["Solar PV", "Wind turbine", "Arduino Uno", "MOSFET inverter"],
     repo: "",
     live: "",
-    image: "/images/project-sample.png",
+    image: "/images/hybrid-power-diagram.png",
   },
 ];
 
