@@ -1,0 +1,16 @@
+# Thaseen Shabik N
+
+> Portfolio of Thaseen Shabik N, also known as MrThabik, Mr.Thabik, Thaseen Shabik or Thaseen. Production Engineer and Electrical and Electronics Engineering diploma holder from Dindigul, Tamil Nadu, India. Former Shift In-Charge (OPED) in High-Pressure Die Casting at TVS Sundaram-Clayton, Oragadam, Chennai (May 2025 to August 2026).
+
+## About
+- Name: Thaseen Shabik N. Also searched as: MrThabik, Mr.Thabik, Thaseen, Shabik, Thaseen Shabik.
+- Led a shift team of 26 (2 OPED engineers and 24 production operators) across Plant 1 and Plant 2.
+- Skills: VMC programming (G-code, M-code, tool offsets), FANUC and ABB robot programming, cycle time improvement, HPDC, 5S, workplace safety.
+- Education: Diploma in Electrical and Electronics Engineering, Government Polytechnic College, Usilampatti (2022 to 2025), 78%, First Class with Distinction.
+- Project: Hybrid Power System with Renewable Energy Resources (solar PV and wind turbine charging a 12V battery, 150W inverter, Arduino Uno monitoring).
+
+## Links
+- [Portfolio](https://mrthabik18.thaseenshabik.in/): interactive 3D desk portfolio
+- [Résumé (PDF)](https://mrthabik18.thaseenshabik.in/resume.pdf)
+- [LinkedIn](https://in.linkedin.com/in/thaseen-shabik-4347a92a8)
+- [GitHub](https://github.com/mrthabik)

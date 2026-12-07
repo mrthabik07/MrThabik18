@@ -25,13 +25,32 @@ export const profile = {
   },
 };
 
-/** Meta tags (browser tab, search results, link previews). */
+/** Meta tags (browser tab, search results, link previews, search engines and AI search). */
 export const site = {
-  // TODO: replace with your real address after the first publish, then publish again.
-  url: "https://your-site.example.com",
-  title: "Thaseen Shabik N · Production Engineer",
+  url: "https://mrthabik18.thaseenshabik.in",
+  title: "Thaseen Shabik N (MrThabik) · Production Engineer",
   description:
-    "Portfolio of Thaseen Shabik N, an Electrical and Electronics Engineering diploma holder and former Shift In-Charge in High-Pressure Die Casting, with VMC and FANUC and ABB robot programming experience.",
+    "Portfolio of Thaseen Shabik N, also known as MrThabik or Mr.Thabik: Production Engineer, Electrical and Electronics Engineering diploma holder and former Shift In-Charge in High-Pressure Die Casting. Dindigul, Tamil Nadu, India.",
+  /** Other names people may search for. Used in meta keywords, structured data and the text search engines read. */
+  aliases: ["MrThabik", "Mr.Thabik", "Thaseen", "Shabik", "Thaseen Shabik", "Thaseen Shabik N"],
+  keywords: [
+    "MrThabik",
+    "Mr.Thabik",
+    "Thaseen",
+    "Shabik",
+    "Thaseen Shabik",
+    "Thaseen Shabik N",
+    "Production Engineer",
+    "Shift In-Charge",
+    "HPDC",
+    "FANUC robot programming",
+    "ABB robot programming",
+    "VMC programming",
+    "Dindigul",
+  ],
+  /** Link-preview image (a screenshot of the hero section) inside public/. */
+  image: "/og-image.jpg",
+  imageAlt: "Thaseen Shabik N portfolio: a desk at night with a lamp and a computer showing his profile",
 };
 
 /** Signature shown in the header, loading screen and book covers.
