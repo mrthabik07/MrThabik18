@@ -14,7 +14,16 @@ const person = {
   name: profile.name,
   alternateName: site.aliases,
   url: base + '/',
-  image: base + '/images/profile.png',
+  image: {
+    '@type': 'ImageObject',
+    '@id': base + '/#face',
+    url: base + '/images/profile.png',
+    contentUrl: base + '/images/profile.png',
+    width: 800,
+    height: 800,
+    caption: profile.name + ' (' + site.aliases.slice(0, 2).join(', ') + ')',
+  },
+  thumbnailUrl: base + '/images/profile.png',
   jobTitle: profile.role,
   description: site.description,
   email: 'mailto:' + profile.links.email,
@@ -23,6 +32,18 @@ const person = {
   worksFor: { '@type': 'Organization', name: experience[0].company },
   knowsAbout: skills.flatMap((g) => g.items),
   sameAs: [profile.links.github, profile.links.linkedin],
+}
+const profilePage = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': base + '/#profilepage',
+  url: base + '/',
+  name: site.title,
+  description: site.description,
+  inLanguage: 'en',
+  dateModified: '2026-12-16',
+  mainEntity: { '@id': base + '/#person' },
+  primaryImageOfPage: { '@id': base + '/#face' },
 }
 const website = {
   '@context': 'https://schema.org',
@@ -39,6 +60,7 @@ const website = {
 // (React replaces it as soon as the page loads)
 const fallback = `
 <main style="font-family:system-ui,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;color:#e8ecf5;background:#04060d">
+  <img src="/images/profile.png" alt="${esc(profile.name)} (${site.aliases.slice(0, 2).map(esc).join(', ')}) face photo" width="160" height="160" style="float:right;border-radius:50%;margin:0 0 12px 16px">
   <h1>${esc(profile.name)} (${site.aliases.slice(0, 2).map(esc).join(', ')})</h1>
   <p>${esc(profile.role)} · ${esc(profile.location)}, India</p>
   <p>${esc(about.paragraphs.join(' '))}</p>
@@ -68,7 +90,7 @@ export default defineConfig({
           .replaceAll('%SITE_IMAGE%', esc(site.image))
           .replaceAll('%SITE_IMAGE_ALT%', esc(site.imageAlt))
           .replaceAll('%AUTHOR%', esc(profile.name))
-          .replaceAll('%JSONLD%', JSON.stringify([person, website]).replace(/</g, '\\u003c'))
+          .replaceAll('%JSONLD%', JSON.stringify([person, profilePage, website]).replace(/</g, '\\u003c'))
           .replace('<div id="root"></div>', `<div id="root">${fallback}</div>`),
     },
   ],
