@@ -31,7 +31,7 @@ const person = {
   alumniOf: { '@type': 'EducationalOrganization', name: experience[1].company },
   worksFor: { '@type': 'Organization', name: experience[0].company },
   knowsAbout: skills.flatMap((g) => g.items),
-  sameAs: [profile.links.github, profile.links.linkedin],
+  sameAs: [profile.links.github, profile.links.linkedin, 'https://thaseenshabik.in'],
 }
 const profilePage = {
   '@context': 'https://schema.org',

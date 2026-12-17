@@ -640,7 +640,7 @@ export default function App() {
 
       <footer className="footer">
         <span className="footer__id"><img src="/brand/mrthabik18-navbar-icon-256x256.png" alt="" width={22} height={22} />© {copy.year} {profile.name}</span>
-        <span>Desk modelled in Blender, rendered with Three.js.</span>
+        <span>More from Mr.Thabik: <a href="https://thaseenshabik.in/websites" rel="me noopener">thaseenshabik.in</a></span>
       </footer>
 
       <nav className="dock" aria-label="Sections">
