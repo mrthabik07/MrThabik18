@@ -41,7 +41,7 @@ const profilePage = {
   name: site.title,
   description: site.description,
   inLanguage: 'en',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-17T22:00:00+05:30',
   mainEntity: { '@id': base + '/#person' },
   primaryImageOfPage: { '@id': base + '/#face' },
 }

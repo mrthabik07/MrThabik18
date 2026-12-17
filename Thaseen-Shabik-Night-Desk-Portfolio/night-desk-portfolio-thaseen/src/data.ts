@@ -30,7 +30,7 @@ export const site = {
   url: "https://mrthabik18.thaseenshabik.in",
   title: "Thaseen Shabik N | Production Engineer Portfolio | Mr.Thabik18",
   description:
-    "Portfolio of Thaseen Shabik N, also known as Mr.Thabik and Mr.Thabik18: Production Engineer, Electrical and Electronics Engineering diploma holder and former Shift In-Charge in High-Pressure Die Casting. Dindigul, Tamil Nadu, India.",
+    "Production Engineer Mr.Thabik18: Thaseen Shabik N, also known as Mr.Thabik. Former Shift In-Charge in High-Pressure Die Casting, FANUC and ABB robots. Dindigul, India.",
   /** Other names people may search for. Used in meta keywords, structured data and the text search engines read. */
   aliases: ["Mr.Thabik18", "Mr.Thabik", "Thaseen", "Shabik", "Thaseen Shabik", "Thaseen Shabik N"],
   keywords: [
