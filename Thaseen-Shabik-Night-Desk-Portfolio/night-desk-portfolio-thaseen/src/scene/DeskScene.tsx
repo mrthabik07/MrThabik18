@@ -890,7 +890,9 @@ export function LoadingVeil() {
   const done = (progress >= 100 && signed) || timedOut;
   return (
     <div className={`veil ${done ? "veil--done" : ""}`} aria-hidden={done}>
+      <img src="/brand/mrthabik18-emblem-transparent-480.png" alt="Mr.Thabik18 logo" className="veil__logo" width={240} height={210} />
       <img src={sig.white} alt={profile.name} className="veil__sig sig-write sig-write--slow" />
+      <span className="veil__tag">Mr.Thabik18</span>
       <div className="veil__bar">
         <span style={{ transform: `scaleX(${progress / 100})` }} />
       </div>

@@ -4,7 +4,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import { caseStudies, copy, metrics, moreRepos, profile, projects, skills, type CaseStudy } from "./data";
 import { city, githubHandle, linkedinHandle, resumeFile } from "./derived";
-import { sig } from "./signature";
 import Roadmap from "./components/Roadmap";
 import ContactDesk from "./components/ContactDesk";
 import PullCord from "./components/PullCord";
@@ -400,7 +399,7 @@ export default function App() {
       </div>
       <header className="topbar">
         <button className="brand" onClick={() => go("home")} aria-label="Back to top">
-          <img src={sig.white} alt={profile.name} className="sig-write" />
+          <img src="/brand/mrthabik18-navbar-horizontal.png" alt="Mr.Thabik18" className="brand__logo" width={175} height={40} />
         </button>
         <button className="btn btn--ghost btn--sm" onClick={openResumeScreen}>
           Résumé
@@ -640,7 +639,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <span>© {copy.year} {profile.name}</span>
+        <span className="footer__id"><img src="/brand/mrthabik18-navbar-icon-256x256.png" alt="" width={22} height={22} />© {copy.year} {profile.name}</span>
         <span>Desk modelled in Blender, rendered with Three.js.</span>
       </footer>
 
