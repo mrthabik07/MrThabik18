@@ -48,9 +48,9 @@ export const site = {
     "VMC programming",
     "Dindigul",
   ],
-  /** Link-preview image (a screenshot of the hero section) inside public/. */
+  /** Link-preview image (your brand card) inside public/. Twitter/X uses public/twitter-card.jpg. */
   image: "/og-image.jpg",
-  imageAlt: "Thaseen Shabik N portfolio: a desk at night with a lamp and a computer showing his profile",
+  imageAlt: "Thaseen Shabik N (Mr.Thabik18): illustrated portrait in a hexagon emblem, with the website address mrthabik18.thaseenshabik.in",
 };
 
 /** Signature shown in the header, loading screen and book covers.
