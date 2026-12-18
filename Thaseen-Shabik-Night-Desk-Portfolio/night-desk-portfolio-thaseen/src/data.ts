@@ -50,7 +50,7 @@ export const site = {
   ],
   /** Link-preview image (your brand card) inside public/. Twitter/X uses public/twitter-card.jpg. */
   image: "/og-image.jpg",
-  imageAlt: "Thaseen Shabik N (Mr.Thabik18): illustrated portrait in a hexagon emblem, with the website address mrthabik18.thaseenshabik.in",
+  imageAlt: "Thaseen Shabik N (Mr.Thabik18): portfolio hero with a glowing 3D night desk, a code monitor and a greeting from Thaseen",
 };
 
 /** Signature shown in the header, loading screen and book covers.
